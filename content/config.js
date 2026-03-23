@@ -7,7 +7,7 @@ if (typeof Zotero.EnterscholarJournal === 'undefined') {
 Zotero.EnterscholarJournal.Config = {
 	getForumURL() {
 		return Zotero.Prefs.get('extensions.enterscholar.forumURL', true)
-			|| 'http://localhost';
+			|| 'https://enterscholar.com';
 	},
 	
 	getJournalQueryURL() {
