@@ -1,0 +1,37 @@
+#enterscholar-journal-prefpane {
+	max-width: 640px;
+}
+
+#enterscholar-journal-prefpane groupbox {
+	padding: 12px 16px;
+	margin: 0 0 16px;
+	border: 1px solid var(--fill-quinary, rgba(0,0,0,.06));
+	border-radius: 8px;
+	background: var(--material-background, transparent);
+}
+
+#enterscholar-journal-prefpane groupbox > label:first-child {
+	margin: 0 0 8px;
+}
+
+#enterscholar-journal-prefpane h2 {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+	padding: 0;
+}
+
+#esj-pref-username-label {
+	font-weight: 600;
+	font-size: 14px;
+}
+
+#esj-pref-login-btn,
+#esj-pref-logout-btn {
+	min-width: 100px;
+}
+
+#esj-pref-not-logged-in label,
+#esj-pref-logged-in hbox {
+	padding: 2px 0;
+}

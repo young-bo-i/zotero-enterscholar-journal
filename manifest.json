@@ -1,0 +1,18 @@
+{
+	"manifest_version": 2,
+	"name": "Journal Info of Enterscholar",
+	"version": "0.1.0",
+	"description": "在 Zotero 中查询期刊详细信息，由恩特学术提供支持。",
+	"author": "EnterScholar",
+	"icons": {
+		"48": "content/icons/icon-48.png",
+		"96": "content/icons/icon-96.png"
+	},
+	"applications": {
+		"zotero": {
+			"id": "enterscholar-journal@enterscholar.com",
+			"update_url": "https://raw.githubusercontent.com/young-bo-i/zotero-enterscholar-journal/main/update.json",
+			"strict_max_version": "8.999"
+		}
+	}
+}

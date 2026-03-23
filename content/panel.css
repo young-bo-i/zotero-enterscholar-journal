@@ -1,0 +1,250 @@
+.esj-panel {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 8px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 12px;
+	color: var(--fill-primary);
+	-moz-user-select: text;
+	user-select: text;
+	cursor: default;
+}
+
+/* Login bar */
+.esj-login-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 8px 10px;
+	background: var(--material-background);
+	border: 1px solid var(--material-border);
+	border-radius: 6px;
+	margin-bottom: 4px;
+}
+.esj-login-text {
+	color: var(--fill-secondary);
+	font-size: 12px;
+}
+.esj-login-btn {
+	-moz-appearance: none;
+	appearance: none;
+	background: #4a90d9;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 4px 16px;
+	font-size: 12px;
+	cursor: pointer;
+	font-weight: 500;
+}
+.esj-login-btn:hover {
+	background: #357abd;
+}
+.esj-login-btn:active {
+	background: #2c6baf;
+}
+
+/* Hint / Loading / Error */
+.esj-hint,
+.esj-loading {
+	padding: 12px;
+	text-align: center;
+	color: var(--fill-secondary);
+	font-size: 12px;
+}
+.esj-loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+}
+.esj-loading::before {
+	content: "";
+	width: 14px;
+	height: 14px;
+	border: 2px solid var(--fill-secondary);
+	border-top-color: transparent;
+	border-radius: 50%;
+	animation: esj-spin 0.8s linear infinite;
+}
+@keyframes esj-spin {
+	to { transform: rotate(360deg); }
+}
+.esj-error {
+	padding: 8px 10px;
+	background: #fee;
+	color: #c00;
+	border-radius: 6px;
+	font-size: 12px;
+}
+.esj-no-data {
+	padding: 12px;
+	text-align: center;
+	color: var(--fill-secondary);
+}
+
+/* Journal Header */
+.esj-journal-header {
+	padding: 10px;
+	background: var(--material-background);
+	border: 1px solid var(--material-border);
+	border-radius: 8px;
+	margin-bottom: 6px;
+}
+.esj-journal-name {
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 1.4;
+	color: var(--fill-primary);
+	margin-bottom: 4px;
+	word-wrap: break-word;
+}
+.esj-journal-tags {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+	font-size: 11px;
+	color: var(--fill-secondary);
+	margin-bottom: 2px;
+}
+.esj-tag {
+	display: inline-block;
+	padding: 1px 6px;
+	border-radius: 3px;
+	font-size: 10px;
+	font-weight: 600;
+}
+.esj-tag-oa {
+	background: #e6f4ea;
+	color: #137333;
+}
+.esj-journal-publisher {
+	font-size: 11px;
+	color: var(--fill-secondary);
+	margin-top: 2px;
+}
+
+/* Metrics Grid */
+.esj-metrics {
+	margin-bottom: 6px;
+}
+.esj-metrics-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 6px;
+}
+.esj-metric-card {
+	padding: 8px 10px;
+	background: var(--material-background);
+	border: 1px solid var(--material-border);
+	border-radius: 8px;
+	text-align: center;
+}
+.esj-metric-value {
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--fill-primary);
+	display: flex;
+	align-items: baseline;
+	justify-content: center;
+	gap: 5px;
+}
+.esj-metric-label {
+	font-size: 10px;
+	color: var(--fill-secondary);
+	margin-top: 2px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+}
+.esj-metric-year {
+	background: var(--material-border);
+	padding: 0 4px;
+	border-radius: 3px;
+	font-size: 9px;
+}
+
+/* Quartile Badges */
+.esj-quartile {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 700;
+	padding: 1px 6px;
+	border-radius: 4px;
+}
+.esj-q1 {
+	background: #e6f4ea;
+	color: #137333;
+}
+.esj-q2 {
+	background: #e8f0fe;
+	color: #1967d2;
+}
+.esj-q3 {
+	background: #fef7e0;
+	color: #b06000;
+}
+.esj-q4 {
+	background: #fce8e6;
+	color: #c5221f;
+}
+.esj-q-default {
+	background: var(--material-border);
+	color: var(--fill-secondary);
+}
+
+/* Detail Sections */
+.esj-details {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+.esj-detail-section {
+	background: var(--material-background);
+	border: 1px solid var(--material-border);
+	border-radius: 8px;
+	overflow: hidden;
+}
+.esj-detail-title {
+	padding: 6px 10px;
+	font-size: 11px;
+	font-weight: 700;
+	color: var(--fill-primary);
+	background: var(--material-mix5);
+	border-bottom: 1px solid var(--material-border);
+	letter-spacing: 0.02em;
+}
+.esj-detail-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	padding: 5px 10px;
+	gap: 10px;
+	border-bottom: 1px solid var(--material-border50, rgba(128,128,128,0.1));
+}
+.esj-detail-row:last-child {
+	border-bottom: none;
+}
+.esj-detail-key {
+	font-size: 11px;
+	color: var(--fill-secondary);
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+.esj-detail-val {
+	font-size: 11px;
+	color: var(--fill-primary);
+	text-align: right;
+	word-break: break-word;
+	max-width: 65%;
+	cursor: text;
+}
+.esj-journal-name,
+.esj-journal-publisher,
+.esj-journal-tags,
+.esj-metric-value {
+	cursor: text;
+}

@@ -1,0 +1,34 @@
+<vbox id="enterscholar-journal-prefpane"
+	onload="Zotero.EnterscholarJournal.Preferences.init()"
+>
+	<vbox class="main-section">
+		<groupbox>
+			<label><html:h2 data-l10n-id="enterscholar-journal-account-section"/></label>
+			
+			<vbox id="esj-pref-not-logged-in">
+				<hbox align="center">
+					<label data-l10n-id="enterscholar-journal-not-logged-in"/>
+					<spacer flex="1"/>
+					<button id="esj-pref-login-btn"
+						data-l10n-id="enterscholar-journal-login-button"
+						oncommand="Zotero.EnterscholarJournal.Preferences.login()"/>
+				</hbox>
+			</vbox>
+			
+			<vbox id="esj-pref-logged-in" hidden="true">
+				<hbox align="center">
+					<label id="esj-pref-username-label"/>
+					<spacer flex="1"/>
+					<button id="esj-pref-logout-btn"
+						data-l10n-id="enterscholar-journal-logout-button"
+						oncommand="Zotero.EnterscholarJournal.Preferences.logout()"/>
+				</hbox>
+			</vbox>
+		</groupbox>
+		
+		<groupbox>
+			<label><html:h2 data-l10n-id="enterscholar-journal-about-section"/></label>
+			<label data-l10n-id="enterscholar-journal-about-desc"/>
+		</groupbox>
+	</vbox>
+</vbox>
