@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "enterscholar-journal@enterscholar.com": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/young-bo-i/zotero-enterscholar-journal/releases/download/v0.1.0/enterscholar-journal.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "6.999"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
